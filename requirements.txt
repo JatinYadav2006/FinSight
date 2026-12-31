@@ -7,3 +7,8 @@ openai
 sentence-transformers
 transformers
 chromadb
+pydantic
+python-dotenv
+fastapi
+uvicorn
+streamlit

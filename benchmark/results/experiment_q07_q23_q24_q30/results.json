@@ -1,0 +1,62 @@
+[
+  {
+    "id": "Q07",
+    "companies": 1,
+    "old_recall": 0.25,
+    "new_recall": 0.25,
+    "old_cov": 1.0,
+    "new_cov": 1.0,
+    "old_cit": 0.1429,
+    "new_cit": 0.5,
+    "old_lat_ms": 6138.3,
+    "new_lat_ms": 7484.3,
+    "old_tokens": 9215,
+    "new_tokens": 9799,
+    "new_answer": "Microsoft identifies multiple material risks associated with the development, deployment, and scaling of artificial intelligence across its platforms. Key risk categories include: (1) AI Model Flaws and Development Challenges, where training datasets may be overbroad, insufficient, or biased, and model outputs may be offensive or inaccurate; (2) Regulatory and Compliance Burdens, driven by emerging global laws such as the EU AI Act, restrictions on advanced AI models, and regional divergence; (3) Infrastructure and Power Constraints, requiring substantial investments in datacenters, land, network equipment, servers equipped with graphics processing units (GPUs), and predictable, affordable electrical energy; (4) Competitive Dynamics, featuring intense competition from hyperscalers, open-source offerings, and frontier model providers that could compress margins; and (5) Misuse and Unintended Consequences, where customers or malicious actors use cloud-based and AI products in ways inconsistent with responsible AI policies, leading to public controversy or regulatory action."
+  },
+  {
+    "id": "Q23",
+    "companies": 2,
+    "old_recall": 0.8,
+    "new_recall": 0.2,
+    "old_cov": 1.0,
+    "new_cov": 1.0,
+    "old_cit": 0.75,
+    "new_cit": 0.5,
+    "old_lat_ms": 13911.0,
+    "new_lat_ms": 5655.9,
+    "old_tokens": 16389,
+    "new_tokens": 9400,
+    "new_answer": "In their latest 10-K filings, both Microsoft and Google highlight significant cloud revenue scale and strong growth driven heavily by artificial intelligence infrastructure and services. Microsoft reported total revenue of $331,839 million in fiscal year 2026, representing an 18% increase driven by growth in Microsoft Cloud [MSFT_2026_Item_7_006]. Microsoft's Intelligent Cloud revenue increased by 30% [MSFT_2026_Item_7_009]. Microsoft's cloud growth drivers span Azure and other cloud services (including consumption-based cloud and AI services, GitHub, virtual desktop offerings, and health/life sciences), Microsoft 365 Commercial cloud (boosted by Microsoft 365 Copilot and E5 usage and revenue per user), LinkedIn, and Dynamics 365 [MSFT_2026_Item_7_005, MSFT_2026_Item_7_009]. Meanwhile, Google Cloud revenues increased by $15.5 billion from 2024 to 2025 [GOOGL_2026_Item_7_014]. Google Cloud growth is driven primarily by Google Cloud Platform (GCP) infrastructure and platform services (including enterprise AI infrastructure, Vertex AI, and Gemini Enterprise), alongside Google Workspace offerings featuring integrated Gemini capabilities [GOOGL_2026_Item_7_006]."
+  },
+  {
+    "id": "Q24",
+    "companies": 2,
+    "old_recall": 0.25,
+    "new_recall": 0.75,
+    "old_cov": 1.0,
+    "new_cov": 1.0,
+    "old_cit": 0.5714,
+    "new_cit": 0.3333,
+    "old_lat_ms": 17775.1,
+    "new_lat_ms": 7250.1,
+    "old_tokens": 13662,
+    "new_tokens": 10678,
+    "new_answer": "Both Apple (AAPL) and NVIDIA (NVDA) face significant supply-chain and manufacturing concentration risks, characterized by a reliance on outsourced manufacturing partners, single or limited sources for critical components, and geographic concentration. However, their specific operational exposures and vulnerabilities differ in several ways. Apple's manufacturing is performed in whole or in part by outsourcing partners primarily located in China mainland, India, Japan, South Korea, Taiwan, and Vietnam. Apple relies on single or limited sources for many critical components and custom parts, exposing it to significant supply shortages, pricing fluctuations, manufacturing yield constraints, and industry-wide semiconductor shortages. Additionally, Apple's international supply chain is vulnerable to restrictions on international trade, tariffs (such as new U.S. tariffs implemented starting in the second quarter of 2025), and geopolitical tensions. NVIDIA highlights a limited number and geographic concentration of global suppliers, foundries, contract manufacturers, assembly and test providers, and memory manufacturers, noting a lack of direct control over product quantity, quality, and delivery schedules. NVIDIA maintains long manufacturing lead times (with lead times for certain supply extending past 12 months) and builds inventory in advance, which combined with inaccurate demand estimation and capacity constraints has caused major mismatches between supply and demand, alongside costly prepayments and long-term commitments. Furthermore, NVIDIA faces distinct export control restrictions and geopolitical regulations imposed by the U.S. and its allies specifically targeting AI-associated semiconductors and GPUs, which can prohibit exports, disrupt distribution channels, create competitive disadvantages, and impact complex data center buildouts."
+  },
+  {
+    "id": "Q30",
+    "companies": 3,
+    "old_recall": 0.6,
+    "new_recall": 0.2,
+    "old_cov": 1.0,
+    "new_cov": 1.0,
+    "old_cit": 0.7778,
+    "new_cit": 0.1111,
+    "old_lat_ms": 16604.7,
+    "new_lat_ms": 7851.6,
+    "old_tokens": 19035,
+    "new_tokens": 12393,
+    "new_answer": "Microsoft (MSFT), Alphabet/Google (GOOGL), and Meta (META) are all making substantial, multi-layered investments in artificial intelligence and its supporting infrastructure, though their specific focal points, partnership models, and financial impacts vary.\n\nMicrosoft views AI as a fundamental transformation across every layer of its technology stack. Its investments focus on R&D compute capacity, AI talent, data, and a long-term strategic partnership with OpenAI that grants Microsoft rights to intellectual property, models, and infrastructure. These ongoing AI investments and growing product usage have impacted gross margins and Microsoft Cloud gross margin percentages. Alphabet employs a full-stack approach centered on AI-optimized infrastructure\u2014including specialized GPUs and custom-built Tensor Processing Units (TPUs) such as the seventh-generation TPU, Ironwood\u2014to support products like Search, YouTube, and Google Cloud. Google expects significant increases in capital expenditures for servers, network equipment, and data centers, noting that AI workloads require substantially more compute power and drive up associated operating costs. Meta targets its AI investments toward powering content ranking, discovery engines, advertiser tools, generative AI experiences, and next-generation models with the vision of building personal superintelligence. Meta anticipates its AI initiatives will require significantly increased infrastructure investments, alongside ongoing Reality Labs (RL) spending on virtual and augmented reality devices, neural interfaces, and wearables such as AI glasses."
+  }
+]

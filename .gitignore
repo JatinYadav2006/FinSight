@@ -4,7 +4,8 @@
 .venv/
 venv/
 env/
-
+.env.*
+!.env.example
 # ----------------------------
 # Python Bytecode
 # ----------------------------

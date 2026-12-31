@@ -176,7 +176,7 @@ class DenseRetriever:
             text=document,
             char_start=int(metadata["char_start"]),
             char_end=int(metadata["char_end"]),
-            token_count=0,
+            token_count=int(metadata.get("token_count", 0)),
             chunk_index=int(metadata["chunk_index"]),
             total_chunks=int(metadata["total_chunks"]),
         )

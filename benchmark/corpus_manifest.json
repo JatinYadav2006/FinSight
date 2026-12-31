@@ -1,0 +1,71 @@
+{
+  "total_chunks": 1026,
+  "corpus_sha256": "2e8e77532f1dbee19f9934eccb118100f56cca7d11b4f5adc0513a25a80fbb22",
+  "companies": {
+    "AAPL": {
+      "company_ticker": "AAPL",
+      "company_name": "Apple Inc.",
+      "filing_year": 2025,
+      "filing_type": "10-K",
+      "chunk_count": 127,
+      "sections": [
+        "Item_1",
+        "Item_1A",
+        "Item_7",
+        "Item_8"
+      ]
+    },
+    "GOOGL": {
+      "company_ticker": "GOOGL",
+      "company_name": "Alphabet Inc.",
+      "filing_year": 2026,
+      "filing_type": "10-K",
+      "chunk_count": 210,
+      "sections": [
+        "Item_1",
+        "Item_1A",
+        "Item_7",
+        "Item_8"
+      ]
+    },
+    "META": {
+      "company_ticker": "META",
+      "company_name": "Meta Platforms, Inc.",
+      "filing_year": 2026,
+      "filing_type": "10-K",
+      "chunk_count": 295,
+      "sections": [
+        "Item_1",
+        "Item_1A",
+        "Item_7",
+        "Item_8"
+      ]
+    },
+    "MSFT": {
+      "company_ticker": "MSFT",
+      "company_name": "MICROSOFT CORP",
+      "filing_year": 2026,
+      "filing_type": "10-K",
+      "chunk_count": 197,
+      "sections": [
+        "Item_1",
+        "Item_1A",
+        "Item_7",
+        "Item_8"
+      ]
+    },
+    "NVDA": {
+      "company_ticker": "NVDA",
+      "company_name": "NVIDIA CORP",
+      "filing_year": 2026,
+      "filing_type": "10-K",
+      "chunk_count": 197,
+      "sections": [
+        "Item_1",
+        "Item_1A",
+        "Item_7",
+        "Item_8"
+      ]
+    }
+  }
+}
